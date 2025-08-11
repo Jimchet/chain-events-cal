@@ -1,0 +1,18 @@
+/* Chain Events Cal basic styles */
+.cec-wrapper{font-family:inherit}
+.cec-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.cec-filters input[type="text"], .cec-filters select{padding:6px 8px}
+.cec-tabs{display:flex;gap:8px;margin:12px 0}
+.cec-tab{padding:6px 10px;border:1px solid #ddd;border-radius:6px;text-decoration:none}
+.cec-tab.active{background:#f5f5f5}
+.cec-list .cec-item{border:1px solid #e5e5e5;border-radius:10px;padding:12px;margin-bottom:10px}
+.cec-item h3{margin:0 0 6px 0}
+.cec-meta{font-size:0.9em;opacity:0.85}
+/* Month grid */
+.cec-month{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cec-month .day{border:1px solid #eee;min-height:90px;border-radius:8px;padding:6px}
+.cec-month .day .date{font-weight:600;font-size:.9em;margin-bottom:4px}
+.cec-month .event{font-size:.9em;margin-bottom:4px}
+/* Week row */
+.cec-week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cec-nav{display:flex;justify-content:space-between;align-items:center;margin:8px 0}
